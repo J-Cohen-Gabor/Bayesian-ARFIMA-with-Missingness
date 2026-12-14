@@ -16,13 +16,13 @@ Rscript mcmc_ma_trunc.R [rep start id] [rep end id] [true d] [n] [missing propor
 Rscript abc_ls.R        [rep start id] [rep end id] [true d] [n] [missing proportion] [true phi] [true theta]
 ```
 
-*rep start id* and *rep end id* give the range of simulated series, *n* is the series length and *missing proportion* is the fraction of values removed (e.g. 0.3). *true phi* and *true theta* are optional: leaving one out, or passing `NA`, drops that term from the model.
+*rep start id* and *rep end id* give the range of simulated series, *n* is the series length and *missing proportion* is the fraction of values removed (e.g. 0.3). *true phi* and *true theta* are optional: passing `NA`, drops that term from the model.
 
 **Example**
 ```
-Rscript mcmc_exact.R 1 5 0.2 500 0.3 0.5 0.2
+Rscript mcmc_exact.R 1 5 0.2 500 0.3 0 0
 ```
-fits ARFIMA(1,d,1) to 5 series (IDs 1 to 5) simulated with $d=0.2$, $\phi=0.5$, $\theta=0.2$, $n=500$ and 30% missing. `Rscript abc_ls.R 1 5 0.2 500 0.3 NA 0.2` fits ARFIMA(0,d,1).
+fits ARFIMA(0,d,0) to 5 series (IDs 1 to 5) simulated with $d=0.2$, $n=500$ and 30% missing. `Rscript abc_ls.R 1 5 0.2 500 0.3 NA 0.2` fits ARFIMA(0,d,1).
 
 The repetition ID is the random seed, so all three programs fit the same series for the same ID and settings.
 
