@@ -38,10 +38,5 @@ One `.rds` file per repetition in `ROOT_DIR`, named from the settings, e.g. `mcm
 Repetitions with an existing output file are skipped, so an interrupted job can be rerun with the same command. Each file can also be `source()`'d without starting a run.
 
 ## References
-Beaumont, M. A., Cornuet, J.-M., Marin, J.-M. and Robert, C. P. (2009). Adaptive approximate Bayesian computation. *Biometrika*, 96(4), 983–990.
 
 Palma, W. and Chan, N. H. (1997). Estimation and forecasting of long-memory processes with missing values. *Journal of Forecasting*, 16(6), 395–410.
-
-Robinson, P. M. (1995). Gaussian semiparametric estimation of long range dependence. *The Annals of Statistics*, 23(5), 1630–1661.
-
-Vihola, M. (2012). Robust adaptive Metropolis algorithm with coerced acceptance rate. *Statistics and Computing*, 22(5), 997–1008.
