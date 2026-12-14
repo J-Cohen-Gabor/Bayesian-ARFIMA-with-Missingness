@@ -1,5 +1,5 @@
 # Bayesian-ARFIMA-with-Missingness
-Code for the paper **"Bayesian methods for estimating long-memory in ARFIMA models with missing data"**.
+Code for the paper **"Approximate Bayesian computation for long-memory ARFIMA models with missing data"**.
 
 Each program simulates ARFIMA($p,d,q$) series, $p,q \in \{0,1\}$, removes values completely at random, and fits the model to the observed values:
 
